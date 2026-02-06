@@ -1,7 +1,7 @@
 // API服务文件，封装所有与后端的通信
 
 // const API_BASE_URL = 'http://localhost:8080/api';
-const API_BASE_URL = 'http://50765fo65fl2.vicp.fun:29532/api';
+const API_BASE_URL = 'https://50765fo65fl2.vicp.fun:29532/api';
 
 // 存储JWT令牌
 let token: string | null = null;
